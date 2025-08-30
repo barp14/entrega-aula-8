@@ -24,7 +24,7 @@ Este projeto contém uma aplicação que utiliza um banco de dados. Siga os pass
     python app.py
     ```
 
-54. **Execute os testes:**
+5. **Execute os testes:**
     ```
     Dentro da aplicação, crie seu usuário e seus dashboards, testando funcionalidades como:
     - Criação de usuário já existente;
